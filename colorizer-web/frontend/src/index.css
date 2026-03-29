@@ -1,0 +1,145 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: radial-gradient(ellipse 140% 100% at 50% 100%, rgba(49, 46, 129, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse 80% 50% at 20% 0%, rgba(30, 58, 138, 0.15) 0%, transparent 45%), #010409;
+}
+
+html::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  background-image: radial-gradient(1.2px 1.2px at 8% 12%, rgba(255, 255, 255, 0.65), transparent),
+    radial-gradient(1px 1px at 22% 38%, rgba(255, 255, 255, 0.4), transparent),
+    radial-gradient(1.5px 1.5px at 41% 9%, rgba(200, 220, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 67% 24%, rgba(255, 255, 255, 0.45), transparent),
+    radial-gradient(1px 1px at 88% 18%, rgba(255, 255, 255, 0.35), transparent),
+    radial-gradient(1.2px 1.2px at 15% 72%, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 52% 61%, rgba(220, 210, 255, 0.45), transparent),
+    radial-gradient(1px 1px at 76% 84%, rgba(255, 255, 255, 0.38), transparent),
+    radial-gradient(1.5px 1.5px at 93% 56%, rgba(255, 255, 255, 0.55), transparent),
+    radial-gradient(1px 1px at 33% 91%, rgba(255, 255, 255, 0.35), transparent),
+    radial-gradient(1px 1px at 45% 48%, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1.2px 1.2px at 61% 17%, rgba(230, 240, 255, 0.45), transparent),
+    radial-gradient(1px 1px at 12% 55%, rgba(255, 255, 255, 0.4), transparent),
+    radial-gradient(1.5px 1.5px at 95% 88%, rgba(255, 255, 255, 0.5), transparent),
+    radial-gradient(1px 1px at 28% 22%, rgba(255, 255, 255, 0.32), transparent),
+    radial-gradient(1px 1px at 71% 71%, rgba(200, 210, 255, 0.42), transparent),
+    radial-gradient(1.2px 1.2px at 54% 92%, rgba(255, 255, 255, 0.48), transparent),
+    radial-gradient(1px 1px at 3% 65%, rgba(255, 255, 255, 0.38), transparent),
+    radial-gradient(1.5px 1.5px at 82% 33%, rgba(255, 255, 255, 0.52), transparent);
+  opacity: 0.9;
+  animation: starPulse 10s ease-in-out infinite alternate;
+}
+
+@keyframes starPulse {
+  from {
+    opacity: 0.65;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0.95;
+    transform: scale(1.02);
+  }
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "DM Sans", system-ui, sans-serif;
+  color: #e2e8f0;
+  position: relative;
+  isolation: isolate;
+  overflow-x: hidden;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: -30%;
+  z-index: -2;
+  pointer-events: none;
+  background: radial-gradient(ellipse 100% 70% at 30% 20%, rgba(91, 33, 182, 0.5), transparent 55%),
+    radial-gradient(ellipse 80% 60% at 85% 45%, rgba(37, 99, 235, 0.4), transparent 50%),
+    radial-gradient(ellipse 90% 80% at 10% 85%, rgba(76, 29, 149, 0.45), transparent 55%),
+    radial-gradient(ellipse 120% 50% at 55% 100%, rgba(49, 46, 129, 0.4), transparent 60%),
+    radial-gradient(ellipse 60% 45% at 70% 10%, rgba(59, 130, 246, 0.2), transparent 50%);
+  animation: nebulaWave 28s ease-in-out infinite;
+}
+
+@keyframes nebulaWave {
+  0%,
+  100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  25% {
+    transform: translate(4%, -5%) rotate(2deg) scale(1.05);
+  }
+  50% {
+    transform: translate(-3%, 4%) rotate(-1.5deg) scale(1.02);
+  }
+  75% {
+    transform: translate(2%, 3%) rotate(1deg) scale(1.04);
+  }
+}
+
+body::after {
+  content: "";
+  position: fixed;
+  inset: -25%;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    115deg,
+    #0a1628,
+    #1e1b4b,
+    #172554,
+    #4c1d95,
+    #312e81,
+    #1e3a8a,
+    #5b21b6,
+    #312e81,
+    #0a1628
+  );
+  background-size: 500% 500%;
+  animation: gradientWave 22s ease-in-out infinite, spaceSway 18s ease-in-out infinite;
+  opacity: 0.72;
+}
+
+@keyframes gradientWave {
+  0% {
+    background-position: 0% 40%;
+  }
+  50% {
+    background-position: 100% 60%;
+  }
+  100% {
+    background-position: 0% 40%;
+  }
+}
+
+@keyframes spaceSway {
+  0%,
+  100% {
+    transform: rotate(0deg) scale(1);
+  }
+  33% {
+    transform: rotate(2.5deg) scale(1.04) translate(1%, -1%);
+  }
+  66% {
+    transform: rotate(-2deg) scale(1.03) translate(-1%, 1%);
+  }
+}
+
+#root {
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}

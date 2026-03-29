@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+# Secrets
+.env
+.env.*
+# Jupyter
+.ipynb_checkpoints/
+# ML / data (tune paths to your repo)
+*.pth
+*.pt
+*.keras
+*.h5
+*.pkl
+data/
+artifacts/
+# OS
+.DS_Store
+Thumbs.db
